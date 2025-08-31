@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Character App</title>
+  <style>
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+    .card { border: 1px solid #ccc; padding: 1rem; text-align: center; }
+    img { max-width: 100%; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Characters</h1>
+  <div id="characterGrid" class="grid"></div>
+  <script type="module" src="./dist/index.js"></script>
+</body>
+</html>
